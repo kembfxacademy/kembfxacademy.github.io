@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050b14">
+<meta name="description" content="ACADEMY | KEMBFX — Market insight dan edukasi trading.">
+<title>ACADEMY | KEMBFX</title>
+<meta name="claude:search" content="Website ACADEMY | KEMBFX: halaman akademi edukasi trading dengan latar trading gelap navy, logo KEMBFX sebagai watermark, dan empat bagian materi (Trading Education, Market Insight, Technical Analysis, Strategy & Setups). Mirip halaman link-in-bio premium untuk akun Instagram edukasi trading.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#f3f7fc;--muted:#b9c8d8;--blue:#2fa8ff;--line:rgba(120,190,255,.28);--card:rgba(4,12,24,.72)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media(max-width:760px){html{scroll-padding-top:150px}}
+body{margin:0;color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:#050b14;overflow-x:clip}
+h1,h2,h3,.brand,.btn,nav a{font-family:Montserrat,Inter,system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+/* background: the user's trading image, untouched; a soft dark overlay keeps text readable */
+.bg{position:fixed;inset:0;z-index:-3;background:#050b14 url("kembfx-background.jpg") center top/cover no-repeat}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,8,16,.18) 0%,rgba(3,8,16,.42) 45%,rgba(3,8,16,.78) 100%)}
+/* wide screens: the portrait image keeps its full height in the centre, a blurred copy fills the sides */
+.bg-side{position:fixed;inset:0;z-index:-4;background:url("kembfx-background.jpg") center/cover no-repeat;filter:blur(28px) brightness(.45);transform:scale(1.1)}
+@media(min-width:900px){.bg{background-size:auto 100vh;background-color:transparent}}
+/* KEMBFX logo as a large, faint watermark that melts into the background */
+.mark{position:fixed;left:50%;top:50%;width:min(78vw,640px);aspect-ratio:1964/1651;transform:translate(-50%,-50%);z-index:-2;pointer-events:none;
+  background:url("kembfx-logo-watermark.png") center/contain no-repeat;opacity:calc(.075 * var(--wm,0));mix-blend-mode:screen;filter:saturate(.7) blur(.3px)}
+/* after the hero the photo dims a little, so the watermark and the sections read cleanly */
+.bg::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(3,8,16,.55);opacity:var(--wm,0)}
+</style>
+<div class="bg-side" aria-hidden="true"></div><div class="bg" aria-hidden="true"></div><div class="mark" aria-hidden="true"></div>
+
+<style>
+header{position:sticky;top:0;z-index:5;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(4,10,20,.62);border-bottom:1px solid var(--line)}
+.bar{max-width:1120px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.06em;text-decoration:none}
+.brand span{color:var(--blue)}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;font-size:13px;font-weight:600;text-decoration:none;color:var(--muted);padding:10px 12px;border-radius:8px;min-height:44px;display:flex;align-items:center}
+nav a:hover{color:#fff;background:rgba(47,168,255,.12)}
+@media(max-width:760px){.bar{flex-direction:column;align-items:stretch;padding:10px 14px 8px}.brand{text-align:center}nav{display:grid;grid-template-columns:1fr 1fr;gap:2px}nav a{justify-content:center;font-size:12.5px;padding:8px 6px;min-height:40px}}
+</style>
+<header>
+  <div class="bar">
+    <a class="brand" href="#top">ACADEMY <span>|</span> KEMBFX</a>
+    <nav aria-label="Navigasi utama">
+      <a href="#trading-education">Trading Education</a>
+      <a href="#market-insight">Market Insight</a>
+      <a href="#technical-analysis">Technical Analysis</a>
+      <a href="#strategy-setups">Strategy &amp; Setups</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{min-height:calc(100svh - 70px);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding:0 18px 56px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero .tag{font-family:Montserrat,Inter,sans-serif;font-weight:700;font-size:clamp(11px,3.2vw,13px);letter-spacing:.12em;white-space:nowrap;color:#cfe3f7;margin:0 0 12px;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.hero p{max-width:520px;margin:0 auto 26px;color:#dbe6f2;font-size:16px;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:10px;font-weight:700;font-size:14px;letter-spacing:.03em;text-decoration:none;transition:transform .2s,background .2s,border-color .2s}
+.btn.main{background:var(--blue);color:#02101e}
+.btn.main:hover{background:#5bbcff;transform:translateY(-1px)}
+.btn.ghost{border:1px solid var(--line);background:rgba(4,12,24,.55);color:#fff}
+.btn.ghost:hover{border-color:var(--blue);transform:translateY(-1px)}
+@media(max-width:760px){.hero{min-height:calc(100svh - 150px);padding-bottom:36px}}
+</style>
+<section class="hero" id="top">
+  <h1 class="sr">ACADEMY | KEMBFX</h1>
+  <p class="tag">MARKET INSIGHT · TRADING EDUCATION</p>
+  <p>Market insight dan edukasi trading: memahami pergerakan market, membaca struktur harga, dan mempelajari strategi secara terukur.</p>
+  <div class="cta">
+    <a class="btn main" href="#trading-education">Mulai belajar</a>
+    <a class="btn ghost" href="https://www.instagram.com/kembfxacademy/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</section>
+
+<style>
+main{max-width:1120px;margin:0 auto;padding:8px 18px 40px;display:grid;gap:18px}
+.sec{border:1px solid var(--line);border-radius:16px;background:var(--card);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:26px 24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:22px;align-items:start}
+.sec h2{font-size:clamp(22px,4vw,30px);line-height:1.15;margin:0 0 8px;font-weight:800}
+.sec h2 em{font-style:normal;color:var(--blue)}
+.sec p{margin:0;color:var(--muted)}
+.sec ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.sec li{padding:12px 14px;border:1px solid rgba(120,190,255,.16);border-radius:10px;background:rgba(2,8,16,.5);font-size:15px}
+.sec li b{display:block;font-weight:600;color:#fff}
+.sec li span{color:var(--muted);font-size:14px}
+.sec .btn{margin-top:16px}
+@media(max-width:760px){.sec{grid-template-columns:minmax(0,1fr);padding:22px 18px}}
+</style>
+<main>
+  <section class="sec" id="trading-education">
+    <div><h2>Trading <em>Education</em></h2><p>Materi dasar sampai lanjutan untuk membangun cara berpikir trading yang terarah dan disiplin.</p>
+      <a class="btn ghost" href="https://www.instagram.com/kembfxacademy/" target="_blank" rel="noopener">Lihat materi di Instagram</a></div>
+    <ul><li><b>Dasar market &amp; candlestick</b><span>Cara membaca pergerakan harga</span></li><li><b>Manajemen risiko</b><span>Stop loss, ukuran posisi, dan disiplin</span></li><li><b>Psikologi trading</b><span>Mengelola keputusan dan emosi</span></li></ul>
+  </section>
+  <section class="sec" id="market-insight">
+    <div><h2>Market <em>Insight</em></h2><p>Pembahasan kondisi market dan data ekonomi, seperti rilis PPI, beserta cara market meresponsnya.</p>
+      <a class="btn ghost" href="https://www.instagram.com/kembfxacademy/" target="_blank" rel="noopener">Ikuti update market</a></div>
+    <ul><li><b>Data ekonomi</b><span>Actual, forecast, dan dampaknya</span></li><li><b>US Dollar &amp; Gold</b><span>Hubungan dan reaksi harga</span></li><li><b>Konteks fundamental</b><span>Faktor yang menggerakkan market</span></li></ul>
+  </section>
+  <section class="sec" id="technical-analysis">
+    <div><h2>Technical <em>Analysis</em></h2><p>Membaca chart secara terstruktur: SNR, market structure, dan price action.</p>
+      <a class="btn ghost" href="https://www.instagram.com/kembfxacademy/" target="_blank" rel="noopener">Pelajari analisis teknikal</a></div>
+    <ul><li><b>SNR</b><span>Support dan resistance</span></li><li><b>Market structure</b><span>BOS, CHOCH, higher high dan higher low</span></li><li><b>Price action</b><span>Membaca reaksi harga di area penting</span></li></ul>
+  </section>
+  <section class="sec" id="strategy-setups">
+    <div><h2>Strategy &amp; <em>Setups</em></h2><p>Konsep strategi dan contoh pembelajaran dari chart historis, sebagai bahan latihan analisis.</p>
+      <a class="btn ghost" href="https://www.instagram.com/kembfxacademy/" target="_blank" rel="noopener">Lihat contoh setup</a></div>
+    <ul><li><b>Sniper entry scalping</b><span>FVG, order block, EMA pullback</span></li><li><b>Break &amp; retest</b><span>Trendline dan konfirmasi</span></li><li><b>Liquidity grab</b><span>Penembusan high/low dan pembalikan</span></li></ul>
+  </section>
+</main>
+
+<style>
+.disc{max-width:1120px;margin:0 auto;padding:0 18px}
+.disc p{margin:0;padding:16px 18px;border:1px solid rgba(120,190,255,.18);border-radius:12px;background:rgba(3,9,18,.78);color:var(--muted);font-size:14px;line-height:1.7}
+footer{text-align:center;padding:28px 18px 34px;color:#9fb2c6;font-size:13px}
+footer b{color:#fff;font-weight:600}
+footer a{color:var(--blue);text-decoration:none}
+</style>
+<section class="disc" aria-label="Disclaimer">
+  <p><b>Disclaimer.</b> Seluruh konten disediakan untuk tujuan edukasi dan informasi. Bukan merupakan ajakan untuk melakukan transaksi maupun jaminan keuntungan.</p>
+</section>
+<footer>© 2026 <b>ACADEMY | KEMBFX</b> · Market Insight · <a href="https://www.instagram.com/kembfxacademy/" target="_blank" rel="noopener">@kembfxacademy</a></footer>
+
+<script>
+{ const root = document.documentElement;
+  const upd = () => root.style.setProperty('--wm', Math.min(1, Math.max(0, (scrollY - innerHeight * .25) / (innerHeight * .5))).toFixed(3));
+  addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); upd(); }
+</script>
+</body>
+</html>
